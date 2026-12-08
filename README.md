@@ -1,6 +1,6 @@
 # Zülal Sekban
 
-MSc student in Bioinformatics and Systems Biology at Gebze Technical University (GTÜ), Istanbul. BSc in Bioengineering from GTÜ.
+MSc student in Bioinformatics and Systems Biology at Gebze Technical University (GTÜ), Istanbul. BSc in Bioengineering from GTU.
 
 ## Research interests
 
